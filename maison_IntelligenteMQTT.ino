@@ -14,8 +14,8 @@
 const char ssid[] = SECRET_SSID;
 const char pass[] = SECRET_PASS;
 #else
-const char ssid[] = "TechniquesInformatique-Etudiant";
-const char pass[] = "shawi123";
+const char ssid[] = "WIFI_SSID_EXEMPLE";
+const char pass[] = "MOT_DE_PASSE_EXEMPLE";
 #endif
 
 #define TRIGGER_PIN 12
@@ -39,7 +39,7 @@ const char pass[] = "shawi123";
 
 #define MQTT_PORT 1883
 #define MQTT_USER "etdshawi"
-#define MQTT_PASS "shawi123"
+#define MQTT_PASS "MOT_DE_PASSE_EXEMPLE"
 #define DEVICE_NAME "2409626"
 const char* mqttServer = "216.128.180.194";
 
